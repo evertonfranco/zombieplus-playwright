@@ -1,0 +1,82 @@
+{
+  "create": {
+    "title": "Guerra Mundial Z",
+    "overview": "Um ex-investigador da ONU tenta encontrar a origem de uma pandemia zumbi.",
+    "company": "Paramount Pictures",
+    "release_year": 2013,
+    "featured": false,
+    "cover": "/images/world-war-z.png"
+  },
+  "madrugada_dos_mortos": {
+    "title": "Madrugada dos Mortos",
+    "overview": "Sobreviventes de um apocalipse zumbi se refugiam em um shopping.",
+    "company": "Universal Pictures",
+    "release_year": 2004,
+    "featured": false,
+    "cover": "/images/dawn-of-the-dead.png"
+  },
+  "a_noite_dos_mortos_vivos": {
+    "title": "A Noite dos Mortos-Vivos",
+    "overview": "Um grupo tenta sobreviver em uma casa cercada por mortos-vivos.",
+    "company": "Continental Distributing",
+    "release_year": 1968,
+    "featured": false,
+    "cover": "/images/night-of-the-living-dead.png"
+  },
+  "despertar_dos_mortos": {
+    "title": "Despertar dos Mortos",
+    "overview": "Sobreviventes buscam abrigo em um shopping durante uma epidemia zumbi.",
+    "company": "United Film Distribution Company",
+    "release_year": 1978,
+    "featured": false,
+    "cover": "/images/dawn-of-the-dead-1978.png"
+  },
+  "exterminio": {
+    "title": "Extermínio",
+    "overview": "Um vírus transforma pessoas em criaturas extremamente violentas.",
+    "company": "20th Century Fox",
+    "release_year": 2002,
+    "featured": false,
+    "cover": "/images/28-days-later.png"
+  },
+  "exterminio_2": {
+    "title": "Extermínio 2",
+    "overview": "Londres tenta se reconstruir após um surto devastador de infectados.",
+    "company": "20th Century Fox",
+    "release_year": 2007,
+    "featured": false,
+    "cover": "/images/28-weeks-later.png"
+  },
+  "rec": {
+    "title": "REC",
+    "overview": "Uma equipe fica presa em um prédio durante uma infestação de infectados.",
+    "company": "Filmax",
+    "release_year": 2007,
+    "featured": false,
+    "cover": "/images/rec.png"
+  },
+  "todo_mundo_quase_morto": {
+    "title": "Todo Mundo Quase Morto",
+    "overview": "Dois amigos tentam sobreviver a um apocalipse zumbi em Londres.",
+    "company": "Universal Pictures",
+    "release_year": 2004,
+    "featured": false,
+    "cover": "/images/shaun-of-the-dead.png"
+  },
+  "zumbilandia": {
+    "title": "Zumbilândia",
+    "overview": "Quatro sobreviventes cruzam os Estados Unidos durante o apocalipse zumbi.",
+    "company": "Sony Pictures Releasing",
+    "release_year": 2009,
+    "featured": false,
+    "cover": "/images/zombieland.png"
+  },
+  "invasao_zumbi": {
+    "title": "Invasão Zumbi",
+    "overview": "Passageiros de um trem lutam para sobreviver a uma epidemia zumbi.",
+    "company": "Next Entertainment World",
+    "release_year": 2016,
+    "featured": false,
+    "cover": "/images/train-to-busan.png"
+  }
+}
